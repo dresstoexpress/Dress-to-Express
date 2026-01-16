@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dress to Express</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <div id="cover" class="page active">
+  <svg
+  class="logo-svg"
+  xmlns="http://www.w3.org/2000/svg"
+  width="200"
+  height="200"
+  viewBox="0 0 120 120"
+>
+  <path
+    d="M40 35 Q60 10 80 35"
+    fill="none"
+    stroke="white"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+
+  <line
+    x1="60"
+    y1="35"
+    x2="40"
+    y2="90"
+    stroke="white"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+
+  <line
+    x1="60"
+    y1="35"
+    x2="80"
+    y2="90"
+    stroke="white"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+</svg>
+
+
+  <h1>DRESS TO EXPRESS</h1>
+  <p><span class="subtext">~Your Vision~</span> &nbsp;&nbsp; <span class="subtext">Our Creation~</span></p>
+
+  <button onclick="goToPage('menu')">Get Started</button>
+</div>
+
+<div id="menu" class="page">
+
+  <svg
+    class="logo-svg"
+    xmlns="http://www.w3.org/2000/svg"
+    width="200"
+    height="200"
+    viewBox="0 0 120 120"
+  >
+
+    <path
+      d="M40 35 Q60 10 80 35"
+      fill="none"
+      stroke="white"
+      stroke-width="4"
+      stroke-linecap="round"
+    />
+
+    <line
+      x1="60"
+      y1="35"
+      x2="40"
+      y2="90"
+      stroke="white"
+      stroke-width="4"
+      stroke-linecap="round"
+    />
+
+    <line
+      x1="60"
+      y1="35"
+      x2="80"
+      y2="90"
+      stroke="white"
+      stroke-width="4"
+      stroke-linecap="round"
+    />
+  </svg>
+
+  <h2>Choose an Option</h2>
+
+  <button onclick="goToPage('aiOutfit')">Link My Look</button>
+  <button onclick="goToPage('shop')">The Fit Studio</button>
+  <button onclick="goToPage('custom')">Outfit Unlocked</button>
+</div>
+
+
+  <div id="aiOutfit" class="page">
+    <h2>Link My Look</h2>
+
+    <div class="chat-container">
+
+  <div class="chat user">
+    <p>
+      Hey, it’s my friend’s wedding in some time and the theme is ‘all pastel’.
+      I need a proper look from top to bottom for this wedding.
+      <br><br>
+      I am on a tight budget of less than 10k and my preferred colour is pastel pink and gold.
+      <br><br>
+      I want a semi stitched lehenga that is sparkly and embroidered.
+      I want an all Indian traditional look as well.
+    </p>
+  </div>
+
+  <button onclick="generateLook()">Generate Look</button>
+
+  <div class="chat bot hidden" id="bot-response">
+    <p>
+      Sure! 💖<br><br>
+      A wedding sounds magical but can get hectic.
+      Don’t worry — you’re going to look stunning 😊<br><br>
+      Here’s a complete pastel pink & gold look curated for you:
+    </p>
+
+    <div class="product">
+      <strong>Lehenga</strong><br>
+      <img src="lehenga.jpg" alt="Lehenga" class="product-image">
+      <a href="https://www.google.com/aclk?sa=L&ai=DChsSEwjR5sDt8I2SAxWdI4MDHRhHF7IYACICCAEQNRoCc2Y&co=1&gclid=CjwKCAiAvaLLBhBFEiwAYCNTfwBkTPd0WZoDzD65cLfijRHiUsflH8iGkfdTvqZ7Nf20Cp4vG4X1QBoCQaMQAvD_BwE&sph=&cid=CAAS9gHkaM9Uq6ZqEAeBoa-veyQ9f-wtNzNNxRxqS3orzw_-AevQVU0db-A49bRNdgAIos1p_6R52ZGas6fzCITSTWez7mbMKytRL48iWEzaGvz9qU8UeMNY2s37WOPFuFDNLcyDmyquYWbM0CGt4onEnbUeb_cpOHDmVwMsuIwhTib1G6PInoUj8yooZYZQlQOGWygZbkiN5GkHuT0QUmBar4LjbhjZ-feSS3gIKPqk_3TVXG73_6X60QKtNlDhEeOFnvElj9JvwXCw3McA2y672tBuNQyNjMK634BdE3AAle_frjOt5S-vnjmGjmeVeRxgQUdZRF44FPU&cce=2&sig=AOD64_0p52yrD8JGnF5mlSvw9WznelHPmg&ctype=70&q=&ved=2ahUKEwidj7vt8I2SAxUVUGcHHfoNLSEQwg8oAHoECAoQJg&nis=8&ch=1&adurl=" target="_blank">View product</a>
+    </div>
+
+    <div class="product">
+      <strong>Maang Tika</strong><br>
+      <img src="tika.jpg" alt="Tika" class="product-image">
+      <a href="https://www.google.com/aclk?sa=L&ai=DChsSEwi3qrmY8o2SAxVdqksFHWbFLw0YACICCAEQKBoCc2Y&co=1&gclid=CjwKCAiAvaLLBhBFEiwAYCNTf4rUUbTRydVJR2SFYoIG8z-1APpoG2vWyPmJ8_T0rVtC-qnCj5tLmxoC3aUQAvD_BwE&sph=&cid=CAAS9gHkaBD8WD3mJ5eLUKZKbvRfY9HUQ7rXhMtknTbk_V5vfsfMqV0U0G16Dr_VyboRDMy2tuUXhabqxE6twgzNNWDaGiTaWveda2KvtzShtJ4YFlEtlsc0utJo7eFT-vT4uTWDnmdnqnP8EgBReZ5T8lZDVxEejnLTwIerxvCou1JwbortXB4mpslyZHIEL2s2XnwePBR18UMNmpECaTKmaJla-Wx2w089rZBHOUF2L039OWabXcxyX8Ype9m07OdVbhKsVAb0O10oxxxZp8nHgKtwhvXnK27L3efPX29p-Vf6DiFR_MStwKQA4Vxir1kt_pwlR7JYnQ8&cce=2&sig=AOD64_3aKN_1XrKuBNfxlCczC3eHh-MuNA&ctype=5&q=&ved=2ahUKEwi4iLCY8o2SAxWBTGcHHUI2PW8Qwg8oAHoECAkQDQ&adurl=" target="_blank">View product</a>
+    </div>
+
+    <div class="product">
+        <strong>Footwear</strong><br>
+        <img src="footwear.jpg" alt="Footwear" class="product-image">
+        <a href="https://www.google.com/aclk?sa=L&ai=DChsSEwj36rW1842SAxUFxjwCHZfeDw4YACICCAEQJRoCc2Y&co=1&gclid=CjwKCAiAvaLLBhBFEiwAYCNTfy7vzcHC4sXq_UnV7x5FTPj8E6Q9iUMegXSW7TXYE84opNNGHINVfBoChlYQAvD_BwE&sph=&cid=CAAS0wHkaMWEQPlCU8CP3SP4UifSp12RRMwQrYUnkIFRQWJ6BNCvj0PKblK-XtgGizPvWh7OEIlOIW9lkmelf2XOO6u80kAXVt1HP_Z3mlEZYoWbTl9g3ZSRWTYNXXNCYUd8JYFGV4LWHrf_6akFc3mVFApgwDRgljh2zfvU0t5h2YwQ5W645Q31RKdfTb8oHqheEdbNUthi2dBaS8sfdLocINB6IHClvBevyrQ7yOWu-GJNXprliJNMQxFaSzIGL94jt6rsI9qUP3WkzXWcnldBnEqkGCFE&cce=2&sig=AOD64_3Di2ZqNsR21X6IhAqQrWX192cgOw&ctype=70&q=&ved=2ahUKEwiTyqy1842SAxXGTGwGHeTqEyUQwg8oAHoECAgQXQ&adurl=" target="_blank">View product</a>
+    </div>
+
+    <div class="product">
+        <strong>Rings</strong><br>
+        <img src="rings.jpg" alt="Rings" class="product-image">
+        <a href="https://www.google.com/aclk?sa=L&ai=DChsSEwjFlJ-A9I2SAxXjuksFHRjCIJIYACICCAEQHhoCc2Y&co=1&gclid=CjwKCAiAvaLLBhBFEiwAYCNTf_Qu5ns5T3r-bK3CXtZrSzlEl-gBD1Hvhoc-C2oR641ctzQTCAdWoBoC6GgQAvD_BwE&sph=&cid=CAAS3gHkaGT-u-uydj87ah0Er2FDo8ScJlshofXt7RidiTvGaNZMwupE2FY0vPQAXLTCqZl4DQK4tquRLQmNrkp2Lkaz-JC6YUCpon8dZXEcvWztamcG_O26HwaZ2vSn8It0kRoC8r8lgTREtvQjFkqsGDRYEqUoklOtfYZXGEQOHUDXcSWI0dlNyA_4Hy-UNySIfzauKR3kigCqi2J-Fq-1lWIiwLMANR8AHB3idM64DmKYTgm4tmQBd9khjywDkyfZ2tWmTeKPu8OLpLFnQFce1PE6TKgyCcSIczg8aFkOYZs&cce=2&sig=AOD64_0QxmZ7dL1NQSrZV3tWMEAM3GqdpA&ctype=70&q=&ved=2ahUKEwjQj5iA9I2SAxVHXWwGHUCKKooQwg8oAHoECAkQEQ&adurl=" target="_blank">View product</a>
+    </div>
+
+    <div class="product">
+        <strong>Bangles</strong><br>
+        <img src="bangles.jpg" alt="Bangles" class="product-image">
+        <a href="https://amzn.in/d/0kvlwqi" target="_blank">View product</a>
+    </div>
+
+    <div class="product">
+        <strong>Necklace and Earrings</strong><br>
+        <img src="necklace.jpg" alt="Necklace" class="product-image">
+        <a href="https://www.google.com/aclk?sa=L&ai=DChsSEwijtKj_9I2SAxWXqWYCHVvpDacYACICCAEQKhoCc20&co=1&gclid=CjwKCAiAvaLLBhBFEiwAYCNTfygogU9CpmRwgbM6RXVZolzBDnQM2OIcSs4YuFkNhacGsS4QxjHeKRoCSCAQAvD_BwE&sph=&cid=CAAS0wHkaM1f57vLBYgrNrXzWwZNrhW6QvMpSl3Jbjsbst1OvLf3VFB6XmEj7HjIQBr7a-jtT_lyy5Yb3bem7bT3JspUD1bBUlOfjXJUPfqMd81cUizyd1bARfsB90kjjJBOEHVFGG9MSWzyt15tSdXq_ebbfbofyJP27uBIU_J3qvQvPbEzTTSN4th_v7vfYs6E47k2fsjCsNUf1pnJvaLspIpIRdL9wx8BZKgHehx_TgSgxJi5kuIwqds3tgb0MVe1-CXoklOWI12fYNGEDL5XJBqXba5i&cce=2&sig=AOD64_3ikIfwO_Xc0dMttksY12JZMVX45g&ctype=70&q=&ved=2ahUKEwi2_aH_9I2SAxWOUGcHHX2iAAEQwg8oAHoECAwQHw&adurl=" target="_blank">View product</a>
+    </div>
+
+    <p>
+      The total cost of this entire fit is  ₹5705 which is under your budget!
+Please do let me know if there is anything else that you might be looking for😊
+    </p>
+
+  </div>
+
+</div>
+
+    <button onclick="goToPage('menu')">Back</button>
+    
+  </div>
+
+  <div id="shop" class="page">
+    <h2>The Fit Studio</h2>
+
+    <div class="shop-grid">
+
+  <div class="shop-item">
+    <img src="item1.jpg" alt="Kurta">
+    <h3>Mustard Yellow Kurta With Embroidery</h3>
+    <p>₹999</p>
+  </div>
+
+  <div class="shop-item">
+    <img src="item2.jpg" alt="Yellow Dress">
+    <h3>Yellow Satin Maxi Dress</h3>
+    <p>₹1,099</p>
+  </div>
+
+  <div class="shop-item">
+    <img src="item3.jpg" alt="Dark Blue Dress">
+    <h3>Dark Blue Satin Maxi Dress</h3>
+    <p>₹1,200</p>
+  </div>
+
+  <div class="shop-item">
+    <img src="item4.jpg" alt="Black Dress">
+    <h3>Black Asymmetrical Dress</h3>
+    <p>₹999</p>
+  </div>
+
+  <div class="shop-item">
+    <img src="item5.jpg" alt="Skirt">
+    <h3>Block Printed Skirt</h3>
+    <p>₹700</p>
+  </div>
+
+  <div class="shop-item">
+    <img src="item6.jpg" alt="Black Blouse">
+    <h3>Black Puff Sleeves Blouse</h3>
+    <p>₹699</p>
+  </div>
+
+  <div class="shop-item">
+    <img src="item7.jpg" alt="Pink Blouse">
+    <h3>Indo-Western Pink Blouse</h3>
+    <p>₹499</p>
+  </div>
+
+  <div class="shop-item">
+    <img src="item8.jpg" alt="Straight Legged Jeans">
+    <h3>Straight Legged Jeans</h3>
+    <p>₹1,200</p>
+  </div>
+
+  <div class="shop-item">
+    <img src="item9.jpg" alt="Flared Jeans">
+    <h3>Flared Jeans With Embroidered Pockets</h3>
+    <p>₹1499</p>
+  </div>
+
+  <div class="shop-item">
+    <img src="item10.jpg" alt="Hip Tee">
+    <h3>Layered Hip Tee</h3>
+    <p>₹599</p>
+  </div>
+
+  <div class="shop-item">
+    <img src="item11.jpg" alt="Starry Night Tee">
+    <h3>Starry Night Tee</h3>
+    <p>₹599</p>
+  </div>
+
+</div>
+
+
+    <button onclick="goToPage('menu')">Back</button>
+  </div>
+
+<div id="custom" class="page">
+  <h2>Outfit Unlocked</h2>
+
+  <div class="chat-container">
+
+    <div class="chat user">
+      <p>
+        Hey, I want a red and white sleeveless top and skirt based on traditional folk culture.
+        <br><br>
+        I want the top to be cropped, red, and detailed with beadings.
+        <br><br>
+        The skirt should have a broad red waistband and flow into white fabric.
+        The edges should feature folk symbols like elephants.
+        <br><br>
+        Please curate and customise a design as per these instructions.
+      </p>
+    </div>
+
+    <button onclick="showDesign()">Generate Design</button>
+
+    <div class="chat bot hidden" id="design-response">
+  <p>
+    Hey! Sounds like a great idea 😊<br><br>
+    Based on your given instructions our designers have curated a look.
+    <br><br>
+    Please let us know whether we should move forward with the design and turn your dream into a reality! 😊
+  </p>
+  <img src="design-look.jpg" class="chat-image">
+</div>
+
+
+<div class="chat user hidden" id="user-confirm">
+  <p>
+    Perfect, this is exactly what I was looking for.<br>
+    Please move forward with it!
+  </p>
+</div>
+
+<button
+  class="send-btn hidden"
+  id="send-btn"
+  onclick="showProgress()"
+>
+  Send
+</button>
+
+    <div class="chat bot hidden" id="progress-response">
+  <p>
+    Dear user,<br><br>
+    Here is the progress report for your outfit.<br>
+    Attached are the pictures of the ongoing curation of your look.<br><br>
+    Hope you love it! ❤️
+  </p>
+  <img src="progress-look.jpg" class="chat-image">
+</div>
+
+
+
+  </div>
+    <div id="designResult" class="output"></div>
+
+    <button onclick="goToPage('menu')">Back</button>
+  </div>
+
+  <script src="script.js"></script>
+
+  <canvas id="stars"></canvas>
+
+<script>
+const canvas = document.getElementById('stars');
+const ctx = canvas.getContext('2d');
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+const numStars = 200; // number of stars
+const stars = [];
+
+for (let i = 0; i < numStars; i++) {
+  stars.push({
+    x: Math.random() * canvas.width,
+    y: Math.random() * canvas.height,
+    radius: Math.random() * 1.5 + 0.5, // star size
+    opacity: Math.random()
+  });
+}
+
+function drawStars() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  for (const star of stars) {
+    ctx.beginPath();
+    ctx.arc(star.x, star.y, star.radius, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(255,255,255,${star.opacity})`;
+    ctx.fill();
+  }
+}
+
+drawStars();
+
+function twinkle() {
+  for (const star of stars) {
+    star.opacity = Math.random();
+  }
+  drawStars();
+}
+
+setInterval(twinkle, 500);
+
+window.addEventListener('resize', () => {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  drawStars();
+});
+</script>
+
+</body>
+</html>
